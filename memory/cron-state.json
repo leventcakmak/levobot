@@ -1,7 +1,7 @@
 {
   "heartbeat": {
-    "last_dispatch": "2026-12-07T09:36:45Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-08T08:07:47Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-07T09:40:34Z",
     "total_runs": 6,
     "total_successes": 0,
